@@ -10,7 +10,7 @@ describe('Test The GET Endpoints', () => {
   it('Should check Processor Service', async () => {
     const processorService = await cds.connect.to('ProcessorService')
     const { Incidents } = processorService.entities
-    expect(await SELECT.from(Incidents)).to.have.length(4)
+    expect(await SELECT.from(Incidents)).to.have.length(5)
   })
 
   it('Should check Customers', async () => {
